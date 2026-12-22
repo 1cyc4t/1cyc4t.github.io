@@ -1,9 +1,5 @@
 # 绘画日记
 
-原账号 https://github.com/l4r14n 。我记住了密码，但没有记邮箱的名称……
-
-这是什么，免费存图区？
-
 ## Tutorials
 
 跟着AI的绘画教程学画，图一乐。
@@ -23,3 +19,4 @@
 - [Strider](./diaries/strider.md)
 - [Ghosts](./diaries/ghosts.md)
 - [Golbo](./diaries/golbo.md)
+- [Cat](./diaries/cat.md)
